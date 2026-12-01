@@ -37,6 +37,13 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (void)nativeAd:(AdbidNativeAd *)nativeAd didFailToShowWithError:(NSError *)error;
 
+/**
+ 模版卡片关闭。仅 isExpressAd 为 YES 时会触发。
+ 关闭被转成点击时不回调，广告继续留在页面上。
+ 宿主收到回调后自行把卡片从列表移除。
+ */
+- (void)nativeAdViewWillClose:(AdbidNativeAd *)nativeAd;
+
 @end
 
 @interface AdbidNativeAd : NSObject
@@ -63,6 +70,13 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, readonly) AdbidAdInfoModel* adInfo;
 
 - (instancetype)initWithSlotId:(NSString *)slotId;
+
+/**
+ 只出模版的广告位在 loadAd 之前调用。
+ 领摩渠道创建 LeadMoadNativeTemplateAd。不是 4011–4015 的填充按失败进入瀑布流下一家。
+ 混出和只出自渲染不要调用。
+ */
+- (void)requireServerTemplate;
 
 /**
  * 加载信息流广告
@@ -93,6 +107,13 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)lossNotice:(AdbidBidLossInfo *)info;
 ///是否准备好，准备好了才能加载广告
 - (BOOL)isReady;
+
+/**
+ 混出时，isExpressAd 为 YES 才返回 4011–4015 模版卡片。
+ 高度已按宽度算好。点击、曝光和关闭都绑在这张视图上，不要再 registerContainer。
+ 自渲染填充返回 nil。
+ */
+- (nullable UIView *)templateViewWithWidth:(CGFloat)width;
 
 @end
 

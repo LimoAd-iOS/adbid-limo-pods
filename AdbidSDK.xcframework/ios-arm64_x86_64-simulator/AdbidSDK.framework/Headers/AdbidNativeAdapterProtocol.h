@@ -33,6 +33,8 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)adapterDidClickNativeAd:(id)adapter;
 /// 广告关闭
 - (void)adapterDidCloseNativeAd:(id)adapter;
+/// 领摩 4011–4015 模版卡片真正关闭。关闭转点击时不会走到这里。
+- (void)adapterNativeAdViewWillClose:(id)adapter;
 
 @end
 
@@ -87,6 +89,8 @@ NS_ASSUME_NONNULL_BEGIN
               extraConfig:(NSDictionary *)extraConfig;
 //是否可以显示
 - (BOOL)isReady;
+/// 4011–4015 模版卡片。其他填充返回 nil。
+- (nullable UIView *)templateViewWithWidth:(CGFloat)width;
 
 @end
 

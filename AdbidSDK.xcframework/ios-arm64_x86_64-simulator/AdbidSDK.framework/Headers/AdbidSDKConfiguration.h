@@ -31,6 +31,8 @@ typedef NS_ENUM(int, AdbidUserGender) {
 @property (nonatomic, assign) AdbidLogLevel logLevel;
 
 @property (nonatomic, copy) NSString *appID; //必传 构建Build对象，入参Sdk初始化参数
+/// 内容应用 id。短剧加载激励时放进该次广告，extrainfo 仅在有值时带上 appId。
+@property (nonatomic, copy, nullable) NSString *contentAppID;
 @property (nonatomic, copy) NSString *appChannel; //设置应用渠道
 
 @property (nonatomic, copy) NSString *appVersion; //设置应用版本

@@ -54,11 +54,11 @@
 		</data>
 		<key>Headers/AdbidNativeAd.h</key>
 		<data>
-		mcvQBM1GDicZmRjtXtaukukpf1g=
+		qun5AYtmuzFIPx795am2+G7CBdQ=
 		</data>
 		<key>Headers/AdbidNativeAdapterProtocol.h</key>
 		<data>
-		O7DrF7t/1JB+n88q6wbbuOm3bts=
+		GIH5oGBBIpv5wRgB5MN/baaY2/E=
 		</data>
 		<key>Headers/AdbidNativeMediaView.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Headers/AdbidNativeObj.h</key>
 		<data>
-		OXi4b0CuChRi5YFrs5WMpRfh6MI=
+		jKeXJKh/WIJyB/CDuKKzvuUD8cA=
 		</data>
 		<key>Headers/AdbidNativeView.h</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Headers/AdbidPublicDefine.h</key>
 		<data>
-		wDcuazM/mOIzUuqk38LIq61jL3w=
+		amqkNZd4Hd+GR13MFjXuo1CGt9E=
 		</data>
 		<key>Headers/AdbidRewardVideoAd.h</key>
 		<data>
@@ -90,7 +90,7 @@
 		</data>
 		<key>Headers/AdbidSDKConfiguration.h</key>
 		<data>
-		ZphOBA+ggicHro+eOesjRbEJQVE=
+		i8RMOyHrY5JFzsd7q6Fay2sEhUo=
 		</data>
 		<key>Headers/AdbidSDKManager.h</key>
 		<data>
@@ -207,14 +207,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VhHfZxMuSOt8Vj3DLkcsajUe/bJar8VUNSysV5k35uQ=
+			mpAEqp6D+yjbDVkeA/l3XI4jdgMwB39qRQ9ghpbR9yA=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeAdapterProtocol.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGBcACBgBp8aejVjS9UsRhVcGVUr6tuqXZ7EQN+k2m8=
+			t+n24lUhRGPemu2UpFYzCv6hSeEX2wM6skoEMGUiwXQ=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeMediaView.h</key>
@@ -228,7 +228,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/oEM1MhpyuLkO1EM2Eav9uzHID/Gwha4u0muY5pVehk=
+			lF3jbgMPl99CiYF2cG8kLol8fnXFTOmsiPG+NrvC3zs=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeView.h</key>
@@ -242,7 +242,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fmJ0PVFafSuDrT7h3ilcpblGQ9v4N6BNDUqRJQVGmWo=
+			6E7v35UO420ng1/31ub90BgfjcthS9hnCb1rtAcs8t4=
 			</data>
 		</dict>
 		<key>Headers/AdbidRewardVideoAd.h</key>
@@ -270,7 +270,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FT1OOyYQEBobCXTtf0TWY7OjJGRG+701gaMdMUW2IHI=
+			ucfL8R3an2ZQsW0CvVAD5qs516sZBFY1lFIuwWjWr7Q=
 			</data>
 		</dict>
 		<key>Headers/AdbidSDKManager.h</key>

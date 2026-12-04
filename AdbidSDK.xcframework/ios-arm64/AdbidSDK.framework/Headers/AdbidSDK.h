@@ -31,14 +31,28 @@ FOUNDATION_EXPORT const unsigned char AdbidSDKVersionString[];
 #import <AdbidSDK/AdbidBannerAd.h>
 
 #import <AdbidSDK/AdbidBaseSplashAdapter.h>
+#import <AdbidSDK/AdbidBaseBannerAdapter.h>
 #import <AdbidSDK/AdbidBaseRewardVideoAdapter.h>
 
 #import <AdbidSDK/AdbidBaseNativeAdapter.h>
 #import <AdbidSDK/AdbidBaseInterstitialAdapter.h>
 
+#import <AdbidSDK/AdbidBaseAdSpot.h>
+#import <AdbidSDK/AdbidAdSpotDefine.h>
 #import <AdbidSDK/AdbidBaseInitAdapter.h>
 #import <AdbidSDK/AdibidAdInitArgument.h>
 
+#import <AdbidSDK/AdbidCommonAdapter.h>
+#import <AdbidSDK/AdbidCommonSplashAdapter.h>
+#import <AdbidSDK/AdbidCommonSplashAdapterBridge.h>
+#import <AdbidSDK/AdbidCommonRewardVideoAdapter.h>
+#import <AdbidSDK/AdbidCommonRewardVideoAdapterBridge.h>
+#import <AdbidSDK/AdbidCommonInterstitialAdapter.h>
+#import <AdbidSDK/AdbidCommonInterstitialAdapterBridge.h>
+#import <AdbidSDK/AdbidCommonBannerAdapter.h>
+#import <AdbidSDK/AdbidCommonBannerAdapterBridge.h>
+#import <AdbidSDK/AdbidCommonNativeAdapter.h>
+#import <AdbidSDK/AdbidCommonNativeAdapterBridge.h>
 #import <AdbidSDK/AdbidSplashAdapterProtocol.h>
 #import <AdbidSDK/AdbidRewardVideoAdapterProtocol.h>
 #import <AdbidSDK/AdbidNativeAdapterProtocol.h>

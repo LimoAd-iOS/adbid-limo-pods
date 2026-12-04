@@ -9,6 +9,7 @@
 #import <AdbidSDK/AdbidBidLossInfo.h>
 #import <AdbidSDK/AdbidAdInfoModel.h>
 #import <AdbidSDK/AdbidMaterialModel.h>
+#import <AdbidSDK/AdbidBaseAdSpot.h>
 
 #import <UIKit/UIKit.h>
 NS_ASSUME_NONNULL_BEGIN
@@ -44,7 +45,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface AdbidRewardVideoAd : NSObject
+@interface AdbidRewardVideoAd : AdbidBaseAdSpot
 
 @property (nonatomic, weak) id<AdbidRewardVideoAdDelegate> delegate;
 /// 返回广告的eCPM，单位：分

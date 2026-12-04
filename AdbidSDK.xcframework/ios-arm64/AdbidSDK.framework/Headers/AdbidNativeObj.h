@@ -49,11 +49,13 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign, readonly) bool isVideoAd;
 
 /**
- 本次填充是否用模版卡片展示。
- 领摩 4011–4015 为 YES，宿主调用 templateViewWithWidth:。
- 其他填充为 NO，继续 registerContainer 自渲染。
+ 是否模版广告。YES 时只使用 expressView，页面把它加到信息流里。
+ NO 时读取 title/desc/iconUrl/imageAdInfo 等字段，并调用 registerContainer。
  */
 @property (nonatomic, assign) BOOL isExpressAd;
+
+/// 模版渲染结果。isExpressAd 为 YES 且加载成功回调发出时才有值。
+@property (nonatomic, strong, nullable) UIView *expressView;
 
 /**
  广告是图片，该属性有值

@@ -9,6 +9,7 @@
 #import <AdbidSDK/AdbidBidLossInfo.h>
 #import <AdbidSDK/AdbidAdInfoModel.h>
 #import <AdbidSDK/AdbidMaterialModel.h>
+#import <AdbidSDK/AdbidBaseAdSpot.h>
 
 #import <UIKit/UIKit.h>
 NS_ASSUME_NONNULL_BEGIN
@@ -33,7 +34,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface AdbidSplashAd : NSObject
+@interface AdbidSplashAd : AdbidBaseAdSpot
 
 @property (nonatomic, weak) id<AdbidSplashAdDelegate> delegate;
 

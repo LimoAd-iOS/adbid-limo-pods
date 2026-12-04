@@ -34,18 +34,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 开屏广告适配层抽象协议
 @protocol AdbidInterstitialAdapterProtocol <NSObject>
 
-/// 适配层代理（回调至AdbidSplashAd）
-@property (nonatomic, weak) id<AdbidInterstitialAdapterDelegate> adapterDelegate;
-/// 广告最大加载时长（毫秒）
-@property (nonatomic, assign) NSInteger maxLoadTime;
-/// 广告eCPM（分）
-@property (nonatomic, readonly) NSInteger eCPM;
-@property (nonatomic, assign) BOOL shouldMuted;///是否静音，默认 NO（非静音）
 /// 广告位ID（不同广告商的ID，如穿山甲的slotID、广点通的placementID）
 @property (nonatomic, copy, readonly) NSString *slotId;
 @property (nonatomic, copy, readonly) NSString* currentRequestId;
-/// 落地页控制器。由聚合层在展示时传入，适配器不保留。
-@property (nonatomic, weak, nullable) UIViewController *viewController;
 
 - (instancetype)initWithSlotId:(NSString *)slotId requestId:(NSString*)requestId;
 /// 加载广告

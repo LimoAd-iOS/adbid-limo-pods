@@ -40,17 +40,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 开屏广告适配层抽象协议
 @protocol AdbidNativeAdapterProtocol <NSObject>
-/**
- 必传.
- 处理广告点击事件的根视图控制器。
- */
-@property (nonatomic, weak, readwrite) UIViewController *rootViewController;
-/// 适配层代理（回调至AdbidNativeAd）
-@property (nonatomic, weak) id<AdbidNativeAdapterDelegate> adapterDelegate;
-/// 广告最大加载时长（毫秒）
-@property (nonatomic, assign) NSInteger maxLoadTime;
-/// 广告eCPM（分）
-@property (nonatomic, readonly) NSInteger eCPM;
+
 /// 广告位ID（不同广告商的ID，如穿山甲的slotID、广点通的placementID）
 @property (nonatomic, copy, readonly) NSString *slotId;
 
@@ -78,10 +68,7 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)loadAdWithToken:(NSString *)token;
 /*
  * 带额外配置的注册方法。已知 extraConfig key：
- *   - templateView   UIView*              模版广告的渲染容器，adapter/Taku 会将真实模版视图插入其中
- *   - mediaView      AdbidNativeMediaView*  App 持有的媒体视图,adapter 在视频广告时可把自家 SDK 的播放视图嵌进它
- *   - adFrame / mediaViewFrame / sizeToFit / adLogoFrame / adOptionsFrame / networkLogoFrame / videoPlayType
- *     模版广告专用,见 AdbidNativeAd.h 注释
+ *   - mediaView  AdbidNativeMediaView*  页面持有的媒体视图。视频广告时，adapter 可把渠道播放视图嵌进它。
  */
 - (void)registerContainer:(__kindof UIView *)containerView
             mainImageView:(__kindof UIImageView *)mainImageView

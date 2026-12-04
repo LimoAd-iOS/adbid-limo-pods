@@ -42,6 +42,12 @@ typedef NS_ENUM(NSInteger, AdbidSplashLandingPageType) {
     AdbidSplashLandingPageType_AppStore        = 6, // ios应用商店下载
 };
 
+/// 信息流广告类型。由外部 App 传入，默认自渲染。
+typedef NS_ENUM(NSInteger, AdbidNativeAdType) {
+    AdbidNativeAdTypeSelfRender = 0, // 自渲染：页面自行排版，并调用 registerContainer 注册展示
+    AdbidNativeAdTypeTemplate   = 1, // 模版渲染：直接使用 data.expressView 展示
+};
+
 typedef NS_ENUM(NSInteger, AdbidPlatform) {
     AdbidPlatform_Unknown = 0,
     AdbidPlatform_GDT = 1,

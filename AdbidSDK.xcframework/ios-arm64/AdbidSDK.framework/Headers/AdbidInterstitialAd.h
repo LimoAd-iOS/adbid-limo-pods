@@ -10,6 +10,7 @@
 #import <AdbidSDK/AdbidPublicDefine.h>
 #import <AdbidSDK/AdbidAdInfoModel.h>
 #import <AdbidSDK/AdbidMaterialModel.h>
+#import <AdbidSDK/AdbidBaseAdSpot.h>
 #import <UIKit/UIKit.h>
 NS_ASSUME_NONNULL_BEGIN
 
@@ -33,7 +34,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface AdbidInterstitialAd : NSObject
+@interface AdbidInterstitialAd : AdbidBaseAdSpot
 
 @property (nonatomic, weak) id<AdbidInterstitialAdDelegate> delegate;
 

@@ -50,25 +50,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 初始化方法
 - (instancetype)initWithSlotId:(NSString *)slotId;
 
-/// 加载广告
-- (void)loadAd;
-
 /// 展示广告（主线程调用）
 - (void)showAd:(UIViewController *)viewController;
 
-
-/// 竞胜上报
-- (void)winNotice:(NSInteger)price;
-
-/// 竞败上报
-- (void)lossNotice:(AdbidBidLossInfo *)info;
-
-//是否可以显示
-- (BOOL)isReady;
-
-@optional
-/// 通过 bidding token 加载。旧版 adapter 可不实现，聚合层会回落到 loadAd。
-- (void)loadAdWithToken:(NSString *)token;
 @end
 
 NS_ASSUME_NONNULL_END

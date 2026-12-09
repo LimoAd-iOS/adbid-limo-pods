@@ -6,6 +6,7 @@
 //
 
 #import <Foundation/Foundation.h>
+#import <AdbidSDK/AdbidPublicDefine.h>
 
 @protocol AdbidCommonSplashAdapter;
 @class AdbidMaterialModel;
@@ -28,6 +29,12 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)splash_didAdClickedWithAdapter:(id<AdbidCommonSplashAdapter>)adapter;
 
 - (void)splash_didAdClosedWithAdapter:(id<AdbidCommonSplashAdapter>)adapter;
+
+/// 广告完成转化（用户关闭落地页）。interactionType 为公共落地页类型。
+/// 与关闭不同：关闭是开屏结束，转化是落地页交互结束，两者时序不固定，
+/// 转化可能在关闭之后才回调。
+- (void)splash_didFinishConversionWithAdapter:(id<AdbidCommonSplashAdapter>)adapter
+                              interactionType:(AdbidAdRedirectionType)interactionType;
 
 @optional
 /// 兼容旧适配器：不带素材的加载成功回调。

@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "AdbidSDK"
-  spec.version      = "2.1.2.9"
+  spec.version      = "2.1.2.10"
   spec.summary      = "Adbid广告SDK"
   spec.description  = <<-DESC
                     Adbid广告SDK提供了广告展示和管理功能
@@ -8,7 +8,7 @@ Pod::Spec.new do |spec|
   spec.homepage     = "https://github.com/LimoAd-iOS/adbid-limo-pods"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
   spec.author       = { "chaizhiyong" => "developer@limoad.com" }
-  spec.platform     = :ios, "13.0"
+  spec.platform     = :ios, "15.0"
   spec.source       = { :git => "https://github.com/LimoAd-iOS/adbid-limo-pods.git", :tag => "#{spec.version}" }
   spec.vendored_frameworks = "AdbidSDK.xcframework"
   spec.swift_version = "5.0"

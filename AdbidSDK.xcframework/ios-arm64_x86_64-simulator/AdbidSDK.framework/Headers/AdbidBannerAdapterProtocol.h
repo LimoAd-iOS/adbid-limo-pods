@@ -41,11 +41,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) CGSize adSize;
 /// 广告位ID（不同广告商的ID，如穿山甲的slotID、广点通的placementID）
 @property (nonatomic, copy, readonly) NSString *slotId;
-@property (nonatomic, copy, readonly) NSString* currentRequestId;
 
-- (instancetype)initWithSlotId:(NSString *)slotId requestId:(NSString*)requestId;
-/// 加载广告
-- (void)loadAd;
+- (instancetype)initWithSlotId:(NSString *)slotId;
 
 /// 展示广告到宿主容器（主线程调用，容器高度 50pt）。成功返回 YES。
 - (BOOL)showBannerAdWithView:(UIView *)view;
@@ -55,18 +52,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// 移除广告视图
 - (void)removeInterstitialView;
 
-/// 竞胜上报
-- (void)winNotice:(NSInteger)price;
-
-/// 竞败上报
-- (void)lossNotice:(AdbidBidLossInfo *)info;
-
-@optional
-/// 通过 bidding token 加载。旧版 adapter 可不实现，聚合层会回落到 loadAd。
-- (void)loadAdWithToken:(NSString *)token;
-
-///是否准备好，准备好了才能加载广告
-- (BOOL)isReady;
 @end
 
 NS_ASSUME_NONNULL_END

@@ -18,7 +18,7 @@
 		</data>
 		<key>Headers/AdbidBannerAdapterProtocol.h</key>
 		<data>
-		jQcPP+Pnbxw3AhBOJNhoHbvvnQc=
+		t0tfwVh2xGqVDNlBUs5peWXYZE4=
 		</data>
 		<key>Headers/AdbidBaseAdSpot.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/AdbidBaseBannerAdapter.h</key>
 		<data>
-		D5YrwnRmT+zjspB0A2EiM0TJpuA=
+		CeX62FspsvndfolTbAEby/ZBOiM=
 		</data>
 		<key>Headers/AdbidBaseInitAdapter.h</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Headers/AdbidBaseInterstitialAdapter.h</key>
 		<data>
-		sZhsEnRALCngixP/lR5t0XYVO5E=
+		QX6/Grm26SIO6FIqg4EzXD9VOoI=
 		</data>
 		<key>Headers/AdbidBaseNativeAdapter.h</key>
 		<data>
-		zZrmMu31PPJ5Aw1hS84xzdOZI58=
+		38cK60HI6oBYepYScNgHsqUsyZQ=
 		</data>
 		<key>Headers/AdbidBaseRewardVideoAdapter.h</key>
 		<data>
-		lpT+XhYTtEYObDK6tNhmYHdijko=
+		sM/YS9LdJqgDU5rf/Y4fP5/KyU8=
 		</data>
 		<key>Headers/AdbidBaseSplashAdapter.h</key>
 		<data>
-		0SI3GCQtdLtshDdt25UOPmhQjps=
+		badNZjmh+u1kFdVFHRXEBZwSBz8=
 		</data>
 		<key>Headers/AdbidBidLossInfo.h</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Headers/AdbidCommonAdapter.h</key>
 		<data>
-		pJTkJ0v+QjZKcdcZzuuDpFBhVWw=
+		LO95xPitsCVLnoqZSQMqpy65/YI=
 		</data>
 		<key>Headers/AdbidCommonBannerAdapter.h</key>
 		<data>
-		qEOj8c6AHdMCxTBtAtbCp4anLsA=
+		EDocnzJFPgzzrNE0Qrqeodfh3eI=
 		</data>
 		<key>Headers/AdbidCommonBannerAdapterBridge.h</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Headers/AdbidCommonInterstitialAdapter.h</key>
 		<data>
-		L+dbaiaEdnrpj4UQlpn++IgYb7Y=
+		oPPJR3MBDlqAvj0WiGQTWi/BjCk=
 		</data>
 		<key>Headers/AdbidCommonInterstitialAdapterBridge.h</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Headers/AdbidCommonNativeAdapter.h</key>
 		<data>
-		NFxnxggiVMj4MWtdEGzvzfHO8rs=
+		A0Bao2VQr4psY4dMYtSCYqE73ZQ=
 		</data>
 		<key>Headers/AdbidCommonNativeAdapterBridge.h</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>Headers/AdbidCommonRewardVideoAdapter.h</key>
 		<data>
-		1ZodY8M2BUhMt8Xu/Hpwzy7uLKU=
+		QBIwq/z/OdHRYjuKLel5a4KqoBA=
 		</data>
 		<key>Headers/AdbidCommonRewardVideoAdapterBridge.h</key>
 		<data>
@@ -90,11 +90,11 @@
 		</data>
 		<key>Headers/AdbidCommonSplashAdapter.h</key>
 		<data>
-		8xQzP8jZaQXfX3k7j/1aK8F4klI=
+		WDX3ldLokJYLBP95kbdZ44DJ/24=
 		</data>
 		<key>Headers/AdbidCommonSplashAdapterBridge.h</key>
 		<data>
-		HeRNDxeOmnuRl2rjT/pQmr7SX38=
+		/JQKXDBfIcXIqEDWqSKyqz6f4cE=
 		</data>
 		<key>Headers/AdbidEcommerceModel.h</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>Headers/AdbidInterstitialAdapterProtocol.h</key>
 		<data>
-		/Tq9+91hmaA+0IljVwK2GP4rB8s=
+		g476BTvcnnfUVAcr8PNlKSXrvOw=
 		</data>
 		<key>Headers/AdbidMaterialModel.h</key>
 		<data>
@@ -114,15 +114,15 @@
 		</data>
 		<key>Headers/AdbidNativeAd.h</key>
 		<data>
-		/2sympANmBX43zgeLuDAWrLG0WQ=
+		O97fSil3zlvY9LCFOp1UVkHM+4c=
 		</data>
 		<key>Headers/AdbidNativeAdapterProtocol.h</key>
 		<data>
-		BroeA86RJj8FtU5UJuZSiKFmr7c=
+		6kZKqhZzImVji/HCE+O+AUCTIDg=
 		</data>
 		<key>Headers/AdbidNativeMediaView.h</key>
 		<data>
-		nb6+aZTAAGth5HKzzAn5slAns5A=
+		GTYZPQNGZ/bZh8pLZbJVIzyXI8M=
 		</data>
 		<key>Headers/AdbidNativeObj.h</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>Headers/AdbidPublicDefine.h</key>
 		<data>
-		VBYd/oX+ZI8xtXp07RlbMvMVUS8=
+		5FbZrO20TNJAaTHJulXoJwQxKdc=
 		</data>
 		<key>Headers/AdbidRewardVideoAd.h</key>
 		<data>
@@ -142,7 +142,7 @@
 		</data>
 		<key>Headers/AdbidRewardVideoAdapterProtocol.h</key>
 		<data>
-		5Y5QIcREkSTqzjkoxvyYsX6S57g=
+		A3dLovAFoDuwz/2hvdrQuDZmnew=
 		</data>
 		<key>Headers/AdbidSDK.h</key>
 		<data>
@@ -162,7 +162,7 @@
 		</data>
 		<key>Headers/AdbidSplashAdapterProtocol.h</key>
 		<data>
-		eXt+mycYOt0o7++v0UANGjd+7G0=
+		ymERudwWrpXk4Y7RKyFIr+MddMU=
 		</data>
 		<key>Headers/AdibidAdInitArgument.h</key>
 		<data>
@@ -170,7 +170,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		x/WYGjj4L8TtbpGObFtlxvT71Fg=
+		3rgrruR4KrzxIwBgKgVY/unm6HU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -204,7 +204,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ynUgocUsjYUZMgMH1BDMCZwaelK8DDbSdQSsIKWFM88=
+			okIMUtRi3aetaxDVS8DeWnxe5C0pgbkbaMPwZS7JppE=
 			</data>
 		</dict>
 		<key>Headers/AdbidBaseAdSpot.h</key>
@@ -218,7 +218,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iNfWwOVl3Z0P1+bayVJkzZmjZtImXOdnSPQRFRIoNxg=
+			WOZ/5GHTxi2Xr749EII3C1qQTz0Xw2h5BjRNslnA4aU=
 			</data>
 		</dict>
 		<key>Headers/AdbidBaseInitAdapter.h</key>
@@ -232,28 +232,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YncV7JIyMf6K7DO+LpglE9pFjbI3DNSap/SSr/akLMY=
+			7UMbww1XHfD8ZQvR8SfQO64/asKQvqUsNjVqM+zUoRw=
 			</data>
 		</dict>
 		<key>Headers/AdbidBaseNativeAdapter.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YqW4MarQ0izFaG0XIkV8tDORirizCafT+e2Z7wvnxXA=
+			Oav4nLwEovbVrPsGd3erKu3kE9+dotMLiQmvkjTEIII=
 			</data>
 		</dict>
 		<key>Headers/AdbidBaseRewardVideoAdapter.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qkiTaY12S4SUoCt9bsl4cvjPMn1hxfP6VSQjLurTS6g=
+			HnrIUyxy2nwxpaECDnjKoG9uPQH0quNmQIpnPYbLt5c=
 			</data>
 		</dict>
 		<key>Headers/AdbidBaseSplashAdapter.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IpozRxfdxLXif7+ANAmM1CrqkF6IkrLfEELS8qlZ4hQ=
+			ad0QkbqN3ngPdmvpqcLTymTWo3yKU0GXazSOalBHU2I=
 			</data>
 		</dict>
 		<key>Headers/AdbidBidLossInfo.h</key>
@@ -267,14 +267,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HOuF/eyJfEtzWL4wmse0VyIu+EZmHZi88n6xSNJStLM=
+			R6R99p44W62iFzDrUzuTuHdBsMqvWBDPpuLbAuCEof8=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonBannerAdapter.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AHpmAJwMa26LlCC98I7IbW0hv0qgf/hv2fV98zOgyNg=
+			j3fBBWLHgAu60nADOLTGAFt3endgQoTMKPp6TjbOP9A=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonBannerAdapterBridge.h</key>
@@ -288,7 +288,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1HdQe2f9BYj8aDKpBDTdyYEnPuDLn607myL2/kBnhM0=
+			844jjcWVHhCiYq3OoQr9FbGBa/EiNpAeIzuf4fRGm5U=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonInterstitialAdapterBridge.h</key>
@@ -302,7 +302,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MwNMTc+hNoJ0zqstpt/B1QrylAYRCj7qpQHo6LSVYFw=
+			Ms+30/+rr60FXxupilC+RMgRQJunDS4qk+sPFjqJGpY=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonNativeAdapterBridge.h</key>
@@ -316,7 +316,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pl0oQfQySZW63ZeLBttTrLQrDdzgNOVwKRP2DtMvup4=
+			ZfFCXCYC4mOcqejg91bub4hxWUkRLilxmeJDV7n67h4=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonRewardVideoAdapterBridge.h</key>
@@ -330,14 +330,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V6o8NvZksYLRW+5EzqkjIs61oBfBj8x3qKN/kEAliZk=
+			rT+HyhMe8gkgXU8efxoqFXbC/ctFAqlVYiz3uU79FB0=
 			</data>
 		</dict>
 		<key>Headers/AdbidCommonSplashAdapterBridge.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cFwiBbsByBavD7EFXWMUnTzmA35DI2tL/fGgHGEo/wc=
+			rVAuMrqVtG7iOSph9UPt7TIqF3fMb2B5IiDEDUX9uJw=
 			</data>
 		</dict>
 		<key>Headers/AdbidEcommerceModel.h</key>
@@ -358,7 +358,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J92xthm7uAxwyASMEVyPH0LEGjx2RwHUEY3zsHYtiSQ=
+			LIfdY3TZtG1CciYmLcaUudSS5dyNuhbaQaBMcKaSoM8=
 			</data>
 		</dict>
 		<key>Headers/AdbidMaterialModel.h</key>
@@ -372,21 +372,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9LU9U4bzrBv+AbQpMwkfXU4JUecgP7u5n4ZKNNCEUgk=
+			5DCFme9PJ0J5BULGksKni2HbUIleCr5/1g2gmVJoaoo=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeAdapterProtocol.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nMBOIYHdcspvMBuViDq6FaD07HgHiSd3hO+Xvmii/oE=
+			4qaoEFm5YUZoTeePqi9hPXnc/+dHWCtsRWaFmDZWLf8=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeMediaView.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1FdhlXODV3UHL/SIGvlwqxDbXQV+T+fvEPREIA0OtGw=
+			p4Lw0c859OlaYb1DUEeiP+0t9Vr6GMG4lNt9DDLAfvg=
 			</data>
 		</dict>
 		<key>Headers/AdbidNativeObj.h</key>
@@ -407,7 +407,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0vvW9eHyM4PKucQyVLLpCtq+ECtkFr5DzHNrNMy5L1k=
+			d01y60++0dFvON+2v+kegHHFVRsVeXTv0Q2d3m+r+Ec=
 			</data>
 		</dict>
 		<key>Headers/AdbidRewardVideoAd.h</key>
@@ -421,7 +421,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kMmf6aOoX/IOgRJrxkRuTFm54o1A0A1LW6bUW5mCL20=
+			YV3wqS1uUgOIVo6BTnIoO8Nwa8ER1atqT/vwlTMselw=
 			</data>
 		</dict>
 		<key>Headers/AdbidSDK.h</key>
@@ -456,7 +456,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bLAWKdQxkNYrqKnTeFw/vsgHADe9ng2TedT7zQkNb/0=
+			7NBK5wRS5nn7ChHZqTfjdVm4rF0XS9yKgmhOQbE49pc=
 			</data>
 		</dict>
 		<key>Headers/AdibidAdInitArgument.h</key>

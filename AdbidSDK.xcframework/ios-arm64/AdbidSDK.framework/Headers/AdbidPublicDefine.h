@@ -8,15 +8,19 @@
 #ifndef AdbidPublicDefine_h
 #define AdbidPublicDefine_h
 
-/// 交互类型
+/// 交互类型。取值与 LeadMoad 的落地页类型（LMSplashAdLandingPageType /
+/// LMInterstitialAdLandingPageType）逐值对齐，0~6 可直转；Safari / Error 渠道侧
+/// 没有对应类型，排在末尾。
 typedef NS_ENUM(NSInteger, AdbidAdRedirectionType) {
-    AdbidAdRedirectionTypeUnknown,        //unknown type
-    AdbidAdRedirectionTypeApp,            //open download page in-app
-    AdbidAdRedirectionTypeWeb,            //open webpage in-app
-    AdbidAdRedirectionTypeDeepLink,       //open deeplink
-    AdbidAdRedirectionTypeAppStore,       //open appstore
-    AdbidAdRedirectionTypeSafari,         //open safari
-    AdbidAdRedirectionTypeError           //can`t open landing page
+    AdbidAdRedirectionTypeUnknown = 0,          //unknown type
+    AdbidAdRedirectionTypeWeb = 1,              //open webpage in-app
+    AdbidAdRedirectionTypeDeepLink = 2,         //open deeplink
+    AdbidAdRedirectionTypeApp = 3,              //open download page in-app
+    AdbidAdRedirectionTypeWeChat = 4,           //open wechat mini program
+    AdbidAdRedirectionTypeUniversalLink = 5,    //open universal link
+    AdbidAdRedirectionTypeAppStore = 6,         //open appstore
+    AdbidAdRedirectionTypeSafari = 7,           //open safari
+    AdbidAdRedirectionTypeError = 8             //can`t open landing page
 };
 
 typedef NS_ENUM(NSInteger, AdbidLogLevel) {

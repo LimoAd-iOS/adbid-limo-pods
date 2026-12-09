@@ -16,27 +16,23 @@ NS_ASSUME_NONNULL_BEGIN
  处理广告点击事件的根视图控制器。
  */
 @property (nonatomic, copy, readonly) NSString *slotId;
-@property (nonatomic, copy, readonly) NSString *currentRequestId;
 
-/// 信息流类型：自渲染 / 模版。默认自渲染，由 AdbidNativeAd 在加载前透传下来。
-@property (nonatomic, assign) AdbidNativeAdType nativeAdType;
- 
-- (instancetype)initWithSlotId:(NSString *)slotId requestId:(NSString*)requestId NS_DESIGNATED_INITIALIZER;
-- (void)updateCurrentRequestId:(NSString *)requestId;
-- (instancetype)init NS_UNAVAILABLE;
+/// 唯一构造入口：必须带 slotId。
+- (instancetype)initWithSlotId:(NSString *)slotId NS_DESIGNATED_INITIALIZER;
 
-/// 按信息流类型加载广告。loadAd 会转到这个方法，子类按类型实现自己的加载逻辑。
-/// 子类未重写时回调“未实现按信息流类型加载”。
-- (void)loadAdWithNativeAdType:(AdbidNativeAdType)nativeAdType;
-
-/// 带 extraConfig 的渲染重载，未 override 的子类回落到 3 参版本
+/// 自渲染注册容器。基类只提供空实现兜底（打日志，不注册），
+/// 自渲染渠道必须重写，把容器/主图/可点视图交给渠道 SDK，否则曝光与点击都不会回传。
+/// 渠道媒体视图由基类统一挂进聚合媒体壳（见 adnMediaView），这里不需要再查找或挂载。
 - (void)registerContainer:(__kindof UIView *)containerView
             mainImageView:(__kindof UIImageView *)mainImageView
-       withClickableViews:(NSArray<__kindof UIView *> *_Nullable)clickableViews
-              extraConfig:(nullable NSDictionary *)extraConfig;
+       withClickableViews:(NSArray<__kindof UIView *> *_Nullable)clickableViews;
 
-//是否可以显示
-- (BOOL)isReady;
+#pragma mark - 渠道媒体视图
+
+/// 渠道自己的媒体视图。基类负责把它挂进聚合的媒体壳，渠道不需要 addSubview、也不接触壳内部。
+/// 普通图片不需要渠道组件时返回 nil；同一次绑定期间必须返回同一实例。
+/// 默认 nil。
+- (nullable UIView *)adnMediaView;
 
 @end
 

@@ -27,6 +27,7 @@ static NSString * const kAdbidNativeAdapterTypeKey         = @"AdbidNativeAdapte
 static NSString * const kAdbidNativeAdapterRequestIdKey    = @"AdbidNativeAdapterRequestId";    // NSString
 static NSString * const kAdbidNativeAdapterPositionIdKey   = @"AdbidNativeAdapterPositionId";   // NSString
 static NSString * const kAdbidNativeAdapterExtKey          = @"AdbidNativeAdapterExt";          // NSDictionary，渠道自定义参数
+static NSString * const kAdbidAdapterConfigExtraKey        = @"AdbidAdapterExtra";             // NSDictionary，宿主扩展参数。适配器从 config 读取，不再经 registerContainer 传参
 
 typedef NS_ENUM(NSInteger, AdbidBidWinLossResultType) {
     AdbidBidWinLossResultTypeWin = 0,
@@ -36,8 +37,12 @@ typedef NS_ENUM(NSInteger, AdbidBidWinLossResultType) {
 @interface AdbidBidWinLossResult : NSObject
 
 @property (nonatomic, assign) AdbidBidWinLossResultType bidResultType;
+/// 竞败：胜方价格；竞胜：本次竞胜价，仅作参考。
 @property (nonatomic, assign) NSInteger winPrice;
+/// 竞胜：结算用的二价，渠道竞胜上报取这个值。
 @property (nonatomic, assign) NSInteger secondPrice;
+/// 竞败：胜方所属平台。竞胜时无意义。
+@property (nonatomic, assign) AdbidPlatform winnerPlatform;
 
 - (instancetype)initWithBidResultType:(AdbidBidWinLossResultType)bidResultType
                              winPrice:(NSInteger)winPrice
@@ -90,8 +95,12 @@ typedef NS_ENUM(NSInteger, AdbidBidWinLossResultType) {
 + (AdbidNativeAdType)nativeAdTypeInConfig:(nullable NSDictionary *)config;
 + (nullable NSString *)stringForKey:(NSString *)key inConfig:(nullable NSDictionary *)config;
 
-/// 竞价 token（kAdbidAdTokenKey）。没传或类型不对返回 nil，适配器据此决定走 loadAdWithToken: 还是 loadAd。
+/// 竞价 token（kAdbidAdTokenKey）。没传或类型不对返回 nil，适配器据此决定走 token 加载还是普通加载。
 + (nullable NSString *)tokenInConfig:(nullable NSDictionary *)config;
+
+/// 宿主扩展参数（kAdbidAdapterConfigExtraKey）。没传、类型不对或空字典返回 nil。
+/// 适配器在 adapter_loadAdWithPlacementId:config: 里读一次即可，展示阶段不用再收参数。
++ (nullable NSDictionary *)extraInConfig:(nullable NSDictionary *)config;
 + (nullable NSDictionary *)dictionaryForKey:(NSString *)key inConfig:(nullable NSDictionary *)config;
 
 /// 通用取值：过滤 NSNull / 空字典，返回原值，类型由调用方判断。
@@ -103,14 +112,23 @@ typedef NS_ENUM(NSInteger, AdbidBidWinLossResultType) {
 @protocol AdbidCommonAdapter <NSObject>
 @required
 
-/// placementId 是渠道广告位。config 携带超时、底部视图、落地页控制器。
+/// 唯一的加载入口。聚合层只会通过它驱动适配器发起请求，不会去调 loadAd。
+/// 聚合保证在加载队列调用，适配器不需要自己切线程。
+/// @param placementId 渠道广告位。可能和创建适配器时的 slotId 不同，需要时按它重建渠道对象。
+/// @param config      按 AdbidAdapterConfigTemplate 组装的数据模版，含尺寸、超时、底部视图、
+///                    落地页控制器、静音、竞价 token；没传的键保持适配器默认值。
 - (void)adapter_loadAdWithPlacementId:(NSString *)placementId
                                config:(NSDictionary *)config;
 
 @optional
 
+/// 广告是否可展示。聚合在展示前调用。
+/// 适配器在这里询问渠道对象能否展示。
 - (BOOL)adapter_isAdValid;
 
+/// 竞价结果回调。竞价的唯一入口，聚合只调这一个方法，不再直接调 winNotice: / lossNotice:。
+/// win 带二价，loss 带胜方价格与平台。适配器在这里拆包，内部转给各自的 winNotice: / lossNotice:；
+/// 基类不实现本方法，没实现的适配器聚合会回落到直调 winNotice: / lossNotice:。
 - (void)adapter_sendNotificationWithBidResult:(AdbidBidWinLossResult *)result;
 
 @end

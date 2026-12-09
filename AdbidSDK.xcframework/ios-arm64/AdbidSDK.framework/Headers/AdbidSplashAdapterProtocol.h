@@ -35,33 +35,19 @@ NS_ASSUME_NONNULL_BEGIN
 @protocol AdbidSplashAdapterProtocol <NSObject>
 
 @property (nonatomic, copy, readonly) NSString *slotId;
-@property (nonatomic, copy, readonly) NSString* currentRequestId;
 
 /// 初始化方法
 - (instancetype)initWithSlotId:(NSString *)slotId;
 
-/// 加载广告
-- (void)loadAd;
-
-/// 展示广告（主线程调用）
+/// 展示广告（主线程调用）。
+/// 已废弃：聚合只调用 adapter_showAdInWindow:（见 AdbidCommonSplashAdapter）。
+/// 仅老适配器兼容用，新适配器不要再实现这三个方法。
+@optional
 - (void)showAd:(UIViewController *)viewController;
 
 - (void)showAdToWindow:(UIWindow *)window;
 
 - (void)showAdToWindow:(UIWindow *)window bottomView:(nullable UIView *)bottomView;
-
-/// 竞胜上报
-- (void)winNotice:(NSInteger)price;
-
-/// 竞败上报
-- (void)lossNotice:(AdbidBidLossInfo *)info;
-
-//是否可以显示
-- (BOOL)isReady;
-
-@optional
-/// 通过 bidding token 加载。旧版 adapter 可不实现，聚合层会回落到 loadAd。
-- (void)loadAdWithToken:(NSString *)token;
 
 @end
 

@@ -39,6 +39,15 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, weak) id<AdbidNativeMediaViewDelegate> delegate;
 
 /**
+ 在容器视图树里找媒体壳。
+
+ 适配器注册视图时用它取媒体容器：页面把 AdbidNativeMediaView 放进广告容器后，
+ 适配器只需把渠道播放器嵌进这个壳，不再通过 registerContainer 的额外参数接收。
+ 容器自身就是媒体壳时返回自己；深度优先返回第一个命中项，找不到返回 nil。
+ */
++ (nullable AdbidNativeMediaView *)adbid_mediaViewInContainer:(nullable UIView *)containerView;
+
+/**
  播放视频
  */
 - (void)play __attribute__((deprecated("Do nothing now, it will work in a future version")));

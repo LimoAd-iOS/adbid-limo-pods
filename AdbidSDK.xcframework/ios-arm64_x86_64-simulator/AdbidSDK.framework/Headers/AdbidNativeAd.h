@@ -15,6 +15,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 @class AdbidNativeAd;
+@class AdbidNativeMediaView;
 
 @protocol AdbidNativeAdDelegate <NSObject>
 /// 广告加载成功。data.isExpressAd 为 YES 时展示 data.expressView；为 NO 时自行排版并 registerContainer。
@@ -71,6 +72,11 @@ NS_ASSUME_NONNULL_BEGIN
 /// 配置未下发 render_type 时不校验。
 @property (nonatomic, assign) AdbidNativeAdType nativeAdType;
 
+/// 宿主扩展参数。需在 loadAd 前设置，加载时随 config 的 extra（kAdbidAdapterConfigExtraKey）下发给适配器，
+/// 由适配器自己在 adapter_loadAdWithPlacementId:config: 里读取并保存（聚合不读、不解析内容）。
+/// 只对自渲染生效。
+@property (nonatomic, copy, nullable) NSDictionary *adapterExtra;
+
 @property (nonatomic, assign, readonly) NSInteger eCPM;
 
 // 广告信息
@@ -100,6 +106,23 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (void)registerContainer:(__kindof UIView *)containerView mainImageView:(__kindof UIImageView *) mainImageView
        withClickableViews:(NSArray<__kindof UIView *> *_Nullable)clickableViews;
+
+/**
+ 注册点击事件，媒体壳由宿主显式传入，SDK 不再从容器里查找。
+ 已在主线程则直接注册展示；非主线程会切到主线程再注册。模版信息流不要调用。
+ @param containerView 原生广告的容器视图。必传
+ @param mainImageView 原生广告的大图容器。可选(如果广告是图片素材，必须传图片容器)
+ @param mediaView 聚合媒体壳 AdbidNativeMediaView，必须是 containerView 本身或其后代。
+                  视频广告必传；普通图片不需要渠道媒体组件时可传 nil。
+ @param clickableViews 可点击的视图数组。可选
+ */
+- (void)registerContainer:(__kindof UIView *)containerView
+            mainImageView:(__kindof UIImageView *_Nullable)mainImageView
+                mediaView:(nullable AdbidNativeMediaView *)mediaView
+       withClickableViews:(NSArray<__kindof UIView *> *_Nullable)clickableViews;
+
+/// 解绑四参数注册建立的媒体挂载与渠道注册。三参数旧入口不受影响。
+- (void)unregisterContainer;
 /// price 二价（即竞败方最高价）
 - (void)winNotice:(NSInteger)price;
 /// info 竞胜方平台  竞胜方最高价

@@ -8,7 +8,7 @@ Pod::Spec.new do |spec|
   spec.homepage     = "https://github.com/LimoAd-iOS/adbid-limo-pods"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
   spec.author       = { "chaizhiyong" => "developer@limoad.com" }
-  spec.platform     = :ios, "15.0"
+  spec.platform     = :ios, "13.0"
   spec.source       = { :git => "https://github.com/LimoAd-iOS/adbid-limo-pods.git", :tag => "#{spec.version}" }
   spec.vendored_frameworks = "AdbidSDK.xcframework"
   spec.swift_version = "5.0"

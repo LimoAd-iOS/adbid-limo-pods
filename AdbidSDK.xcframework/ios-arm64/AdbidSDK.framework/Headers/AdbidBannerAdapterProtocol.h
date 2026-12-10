@@ -11,29 +11,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// 开屏广告适配层代理（回调给AdbidSplashAd）
-@protocol AdbidBannerAdapterDelegate <NSObject>
-@optional
-/// 素材加载成功 extra 扩展数据
-- (void)adapterDidLoadBannerAd:(id)adapter extra:(NSDictionary*)extra;
-/// 加载失败
-- (void)adapterDidFailToLoadBannerAd:(id)adapter withError:(NSError *)error;
-/// 展示成功
-- (void)adapterDidShowBannerAd:(id)adapter;
-/// 展示失败
-- (void)adapterDidFailToShowBannerAd:(id)adapter withError:(NSError *)error;
-/// 广告点击
-- (void)adapterDidClickBannerAd:(id)adapter;
-/// 广告关闭
-- (void)adapterDidCloseBannerAd:(id)adapter;
-/// 广告完成转化(关闭落地页)
-- (void)adapterDidFinishConversion:(id)adapter interactionType:(int)interactionType;
-/// 自动刷新即将开始
-- (void)adapterBannerAdWillRefresh:(id)adapter;
-
-@end
-
-/// 开屏广告适配层抽象协议
+/// 横幅广告适配层抽象协议
 @protocol AdbidBannerAdapterProtocol <NSObject>
 
 @property (nonatomic, assign) BOOL showCloseButton;

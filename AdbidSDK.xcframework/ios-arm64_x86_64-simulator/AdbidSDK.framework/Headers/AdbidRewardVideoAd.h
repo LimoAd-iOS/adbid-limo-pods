@@ -15,6 +15,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 @class AdbidRewardVideoAd;
+
 @protocol AdbidRewardVideoAdDelegate <NSObject>
 @optional
 /// 开屏广告素材加载成功
@@ -30,6 +31,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 广告完成转化(关闭落地页)
 - (void)rewardVideoAdDidFinishConversion:(AdbidRewardVideoAd *)rewardVideoAd interactionType:(AdbidAdRedirectionType)interactionType;
+
 /// 开屏广告关闭
 - (void)rewardVideoAdDidClose:(AdbidRewardVideoAd *)rewardVideoAd;
 

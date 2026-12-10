@@ -11,36 +11,6 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// 开屏广告适配层代理（回调给AdbidSplashAd）
-@protocol AdbidRewardVideoAdapterDelegate <NSObject>
-@optional
-/// 素材加载成功
-- (void)adapterDidLoadRewardVideoAd:(id)adapter;
-/// 素材加载成功，并携带平台扩展数据
-- (void)adapterDidLoadRewardVideoAd:(id)adapter extra:(NSDictionary *)extra;
-/// 加载失败
-- (void)adapter:(id)adapter didFailToLoadRewardVideoAdWithError:(NSError *)error;
-/// 展示成功
-- (void)adapterDidShowRewardVideoAd:(id)adapter;
-/// 展示失败
-- (void)adapter:(id)adapter didFailToShowRewardVideoAdWithError:(NSError *)error;
-/// 广告点击
-- (void)adapterDidClickRewardVideoAd:(id)adapter;
-/// 广告关闭
-- (void)adapterDidCloseRewardVideoAd:(id)adapter;
-/// 广告完成转化(关闭落地页)
-- (void)adapterRewardedVideoAdDidFinishConversion:(id)adapter interactionType:(int)interactionType;
-
-///激励视频开始播放
-- (void)adapterRewardedVideoAdStartPlay:(id)adapter;
-
- ///激励视频播放完成或者发生错误时回调
-- (void)adapterRewardedVideoAdDidPlayFinish:(id)adapter withError:(NSError *_Nullable)error;
- ///视频广告播放达到激励条件回调
-- (void)adapterRewardVideoAdDidRewardEffective:(id)adapter;
-
-@end
-
 /// 开屏广告适配层抽象协议
 @protocol AdbidRewardVideoAdapterProtocol <NSObject>
 

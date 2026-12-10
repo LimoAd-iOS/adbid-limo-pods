@@ -4,6 +4,7 @@
 //
 
 #import <Foundation/Foundation.h>
+#import <AdbidSDK/AdbidPublicDefine.h>
 
 @protocol AdbidCommonRewardVideoAdapter;
 @class AdbidMaterialModel;
@@ -32,6 +33,12 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)rewardVideo_didAdPlayFinishWithAdapter:(id<AdbidCommonRewardVideoAdapter>)adapter error:(nullable NSError *)error;
 
 - (void)rewardVideo_didAdVerifyRewardWithAdapter:(id<AdbidCommonRewardVideoAdapter>)adapter;
+
+/// 广告完成转化（用户关闭落地页）。interactionType 为公共落地页类型。
+/// 与关闭不同：关闭是激励视频播放结束，转化是落地页交互结束，两者时序不固定，
+/// 转化可能在关闭之后才回调。
+- (void)rewardVideo_didFinishConversionWithAdapter:(id<AdbidCommonRewardVideoAdapter>)adapter
+                                   interactionType:(AdbidAdRedirectionType)interactionType;
 
 @optional
 /// 兼容旧适配器：不带素材的加载成功回调。

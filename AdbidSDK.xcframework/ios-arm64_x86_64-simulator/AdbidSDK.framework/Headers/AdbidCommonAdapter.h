@@ -18,6 +18,7 @@ static NSString * const kAdbidAdVideoMutedKey = @"AdbidAdVideoMuted";
 static NSString * const kAdbidAdSizeKey = @"AdbidAdSize";
 static NSString * const kAdbidSplashBottomViewKey = @"AdbidSplashBottomView";
 static NSString * const kAdbidAdTokenKey = @"AdbidAdToken";                                    // NSString，竞价 token
+static NSString * const kAdbidAdAllowPersonalizedKey = @"AdbidAdAllowPersonalized";             // NSNumber(BOOL)，是否允许个性化广告
 
 /// MARK: - 适配器 config 数据模版用到的键
 /// 所有渠道适配器的 adapter_loadAdWithPlacementId:config: 都按这套键传值；
@@ -91,6 +92,8 @@ typedef NS_ENUM(NSInteger, AdbidBidWinLossResultType) {
 + (NSInteger)timeoutInConfig:(nullable NSDictionary *)config;
 + (BOOL)hasMutedInConfig:(nullable NSDictionary *)config;
 + (BOOL)mutedInConfig:(nullable NSDictionary *)config;
+/// 是否允许个性化广告（kAdbidAdAllowPersonalizedKey）。没传或类型不对时返回 NO。
++ (BOOL)allowPersonalizedInConfig:(nullable NSDictionary *)config;
 + (BOOL)hasNativeAdTypeInConfig:(nullable NSDictionary *)config;
 + (AdbidNativeAdType)nativeAdTypeInConfig:(nullable NSDictionary *)config;
 + (nullable NSString *)stringForKey:(NSString *)key inConfig:(nullable NSDictionary *)config;
